@@ -104,15 +104,15 @@ export default async function MilestonesPage() {
             }
 
             return (
-              <div key={cat} className={`rounded-[2rem] border ${borderColor} ${bgColor} overflow-hidden shadow-sm flex flex-col h-[75vh]`}>
-                <div className={`p-4 ${headerBgColor} border-b ${borderColor} flex flex-col items-center justify-center gap-2 relative`}>
-                  <div className="w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-sm -mt-8 mb-2 border border-border">
-                     <CategoryIcon type={cat} className="w-6 h-6 opacity-80" />
-                  </div>
+              <div key={cat} className={`rounded-[2rem] border ${borderColor} ${bgColor} shadow-sm flex flex-col h-[75vh] relative mt-6`}>
+                <div className="absolute -top-6 left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-sm border border-border z-10">
+                   <CategoryIcon type={cat} className="w-6 h-6 opacity-80" />
+                </div>
+                <div className={`pt-8 pb-4 px-4 ${headerBgColor} border-b ${borderColor} rounded-t-[2rem] flex flex-col items-center justify-center gap-1`}>
                   <h2 className={`font-bold text-lg capitalize ${titleColor}`}>{cat} Skills</h2>
                   <p className="text-xs font-bold uppercase tracking-widest text-primary-400">{catMilestones.length} Milestones</p>
                 </div>
-                <div className="p-4 sm:p-6 overflow-y-auto flex flex-col gap-4 scrollbar-thin scrollbar-thumb-primary-200">
+                <div className="p-4 sm:p-6 overflow-y-auto flex flex-col gap-4 scrollbar-thin scrollbar-thumb-primary-200 rounded-b-[2rem]">
                   {catMilestones.map((milestone) => (
                     <div key={milestone.id} className="bg-white rounded-2xl p-5 shadow-sm border border-border/60 hover:shadow-md transition-shadow">
                       <div className="flex items-center gap-2 mb-2">

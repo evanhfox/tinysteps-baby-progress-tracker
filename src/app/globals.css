@@ -38,27 +38,13 @@
 }
 
 :root {
+  color-scheme: light;
   --background: #fafafa;
   --foreground: #18181b;
   --card: #ffffff;
   --card-foreground: #18181b;
   --border: #e4e4e7;
   --radius: 1rem;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #09090b;
-    --foreground: #fafafa;
-    --card: #18181b;
-    --card-foreground: #fafafa;
-    --border: #27272a;
-
-    --color-cat-mental: #0284c7;
-    --color-cat-physical: #16a34a;
-    --color-cat-sensory: #db2777;
-    --color-cat-social: #ca8a04;
-  }
 }
 
 body {
